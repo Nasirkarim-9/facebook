@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Create Account</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="signup-body">
+    <div class="signup-container">
+        <div class="signup-left">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="fb-logo-large">
+            <h1>Create a Facebook account to connect with friends, family and people you know.</h1>
+        </div>
+
+        <div class="signup-right">
+            <div class="signup-box">
+                <form id="signupForm">
+                    <div class="name-inputs">
+                        <input type="text" placeholder="First name" required>
+                        <input type="text" placeholder="Last name" required>
+                    </div>
+                    <input type="tel" placeholder="Mobile number or email" required>
+                    <input type="password" placeholder="New password" required>
+                    <p class="birthday-text">Birthday</p>
+                    <div class="birthday-inputs">
+                        <select required>
+                            <option>Day</option>
+                            <option>1</option><option>2</option><!-- Add all days -->
+                        </select>
+                        <select required>
+                            <option>Month</option>
+                            <option>Jan</option><option>Feb</option><!-- Add all months -->
+                        </select>
+                        <select required>
+                            <option>Year</option>
+                            <option>1990</option><option>1991</option><!-- Add years -->
+                        </select>
+                    </div>
+                    <label class="gender-label">
+                        <input type="radio" name="gender" value="female" required> Female
+                        <input type="radio" name="gender" value="male" required> Male
+                    </label>
+                    <p class="terms-text">By clicking Sign Up, you agree to our <a href="#">Terms</a>, <a href="#">Data Policy</a> and <a href="#">Cookies Policy</a>. You may receive SMS notifications from us and can opt out at any time.</p>
+                    <button type="submit" class="signup-btn">Sign Up</button>
+                </form>
+                <a href="index.html" class="login-link">Already have an account?</a>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>

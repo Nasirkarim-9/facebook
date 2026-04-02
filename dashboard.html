@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - Ali Khan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    
+    <input type="checkbox" id="sidebarToggle" class="sidebar-checkbox">
+
+   
+    <label for="sidebarToggle" class="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+    </label>
+
+    
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="fb-logo">
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+        
+        <div class="sidebar-menu">
+            <a href="#" class="menu-item active"><i class="fas fa-home"></i><span>Home</span></a>
+            <a href="#" class="menu-item"><i class="fas fa-users"></i><span>Friends</span></a>
+            <a href="#" class="menu-item"><i class="fas fa-store"></i><span>Marketplace</span></a>
+            <a href="#" class="menu-item"><i class="fas fa-gamepad"></i><span>Games</span></a>
+            <a href="#" class="menu-item"><i class="fas fa-video"></i><span>Watch</span></a>
+            <a href="#" class="menu-item"><i class="fas fa-calendar"></i><span>Events</span></a>
+        </div>
+
+        <div class="sidebar-section">
+            <h4>Favorites</h4>
+            <a href="#" class="shortcut-item">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=32&h=32&fit=crop&crop=face" alt="Ayesha">
+                <span>Ayesha Khan</span>
+            </a>
+            <a href="#" class="shortcut-item">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=32&h=32&fit=crop&crop=face" alt="Bilal">
+                <span>Beauty queen</span>
+            </a>
+            <a href="#" class="shortcut-item">
+                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=32&h=32&fit=crop&crop=face" alt="Sana">
+                <span>Sana Malik</span>
+            </a>
+        </div>
+        <div class="sidebar-section">
+            <h4>Groups</h4>
+            <a href="#" class="group-item"><i class="fas fa-users"></i> Lahore Foodies</a>
+            <a href="#" class="group-item"><i class="fas fa-users"></i> PSL Fans Pakistan</a>
+        </div>
+    </div>
+
+
+    
+    <div class="main-content">
+        
+        <div class="top-bar">
+            <div class="top-left">
+                <label for="sidebarToggle" class="top-menu"><i class="fas fa-bars"></i></label>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search Facebook">
+                </div>
+            </div>
+            <div class="top-right">
+                <div class="top-icons">
+                    <i class="fas fa-home top-icon active"></i>
+                    <i class="fas fa-users top-icon"></i>
+                    <i class="fas fa-bell top-icon"></i>
+                    <i class="fas fa-video top-icon"></i>
+                </div>
+                <div class="profile-section">
+                    <img src="./img/nasirpic.png" alt="Ali Khan" class="profile-pic">
+                    <span>NASIR KARIM</span>
+                    <i class="fas fa-caret-down"></i>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="stories-section">
+            <div class="stories">
+                <div class="story">
+                    <img src="./img/nasirpic.png" alt="You">
+                    <i class="fas fa-plus-circle story-plus"></i>
+                    <p>Create Story</p>
+                </div>
+                <div class="story active">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=56&h=56&fit=crop&crop=face" alt="Ayesha">
+                    <p>Ayesha Khan</p>
+                </div>
+                <div class="story">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=56&h=56&fit=crop&crop=face" alt="Bilal">
+                    <p>Bilal Ahmed</p>
+                </div>
+            </div>
+        </div>
+
+        
+        
+        <div class="create-post">
+            <div class="post-input-section">
+                <img src="./img/nasirpic.png" alt="NASIR KARIM">
+                <input type="text" placeholder="What's on your mind, NASIR?">
+            </div>
+            <div class="post-actions">
+                <button class="post-action"><i class="fas fa-video"></i> Live</button>
+                <button class="post-action"><i class="fas fa-images"></i> Photo</button>
+                <button class="post-action"><i class="fas fa-smile"></i> Feeling</button>
+            </div>
+        </div>
+
+        
+        <div class="posts-feed">
+           
+            <article class="post post-style-1">
+                <div class="post-header">
+                    <img src="./img/haneef 2.jpeg" alt="haneef">
+                    <div>
+                        <h3>Haneef Zehri</h3>
+                        <span>🌟 Khuzdar, Pakistan • 2h</span>
+                    </div>
+                    <i class="fas fa-ellipsis-h"></i>
+                </div>
+                <p>Best Developer in pakistan<br><small>#khuzdar #webdeveloper</small></p>
+                <div class="post-image">
+                    
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn like-btn"><i class="fas fa-thumbs-up"></i> Like</button>
+                    <button class="action-btn"><i class="fas fa-comment"></i> Comment</button>
+                    <button class="action-btn"><i class="fas fa-share"></i> Share</button>
+                </div>
+                <div class="post-stats">
+                    <span>❤️ 1.2K</span> <span>💬 234</span> <span>🔄 89</span>
+                </div>
+            </article>
+
+            
+            <article class="post post-style-2">
+                <div class="post-header">
+                    <img src="./img/nabeel k.jpeg" alt="nabeel">
+                    <div>
+                        <h3>Nabeel Khan</h3>
+                        <span>🏏 Awaran, Pakistan • 4h</span>
+                    </div>
+                </div>
+                <p>updated his profile picture 🟢🟡 <small>#nabeel #baloch #awaran</small></p>
+                <div class="post-image">
+                    
+                </div>
+                <div class="post-actions">
+                    <button class="action-btn like-btn"><i class="fas fa-thumbs-up"></i> Like</button>
+                    <button class="action-btn"><i class="fas fa-comment"></i> 89 comments</button>
+                </div>
+            </article>
+
+
+            <article class="post post-style-3">
+                <div class="post-header">
+                    <img src="./img/yaseen qalat.jpeg" alt="Sana Malik">
+                    <div>
+                        <h3>YASEEN QALAT</h3>
+                        <span>🌅 QALAT, Pakistan • 1d</span>
+                    </div>
+                </div>
+                <p>qalat beauty! 🇵🇰<br><small>#qalatbeauty #qalatLife</small></p>
+                <div class="post-image gradient-overlay">
+                    
+                </div>
+            </article>
+
+            
+            <article class="post post-style-1">
+                <div class="post-header">
+                    <img src="./img/n2.jpeg" alt="Ali Khan">
+                    <div>
+                        <h3>Noshad Khan</h3>
+                        <span>🎓 wazeeristan, Pakistan • 6h</span>
+                    </div>
+                </div>
+               
+                <div class="post-image">
+                    
+                </div>
+            </article>
+
+            
+            <article class="post post-style-2 video-post">
+                <div class="post-header">
+                    <img src="./img/mulla tufan.jpeg" alt="Hassan Raza">
+                    <div>
+                        <h3>Arif Raza</h3>
+                        <span>📹karachi • 3h</span>
+                    </div>
+                </div>
+                <p>karachi  Highway traffic be like 😂🚗<br><small>#karachi #TrafficLife</small></p>
+                <div class="video-container">
+                    
+                </div>
+            </article>
+
+            
+            <article class="post post-style-3">
+                <div class="post-header">
+                    <img src="./img/NOOR.jpeg" alt="Bilal Ahmed">
+                    <div>
+                        <h3>NOORULLAH</h3>
+                        <span>🍵 WAZEERISTAN • 1h</span>
+                    </div>
+                </div>
+                <p>GOOD friends! 🌶️🥣 ?<br><small>#wazeeristan #StreetFood</small></p>
+                
+            </article>
+
+            
+            <article class="post post-style-1 carousel-post">
+                <div class="post-header">
+                    <img src="./img/adnan.jpeg" alt="adnan">
+                    <div>
+                        <h3>Adnan baloch</h3>
+                        <span>🏔️ Bulehda • 12h</span>
+                    </div>
+                </div>
+                <p>bulehda hill station magic! ❄️✨ 3 photos<br><small>#bulehda #PakistanTravel</small></p>
+                <div class="carousel">
+                   
+                </div>
+            </article>
+
+            
+            <article class="post post-style-2">
+                <div class="post-header">
+                    <video src="./video/ssstik.io_@aqsasarwar.official_1775111016837.mp4" controls muted loop>chai</video>
+                    <div>
+                        <h3>FAMOUS CHAI RECIPE</h3>
+                        <span>🎨 Karachi • 5h</span>
+                    </div>
+                </div>
+                
+            </article>
+
+            <article class="post post-style-3">
+                <div class="post-header">
+                    <img src="./img/jawad.jpeg" alt="Ali Khan">
+                    <div>
+                        <h3>jawad Khan</h3>
+                        <span>☕️ mashke • 8h</span>
+                    </div>
+                </div>
+                
+            </article>
+
+            
+
+           
+            <article class="post post-style-1">
+                <div class="post-header">
+                    <img src="./img/mulla qadeer.jpeg" alt="Hassan">
+                    <div>
+                        <h3>mulla qadeer</h3>
+                        <span>🇵🇰 Awaran • 2d</span>
+                    </div>
+                </div>
+                <p>at awaran village ✨🕰️<br><small>#awaran #NightPhotography</small></p>
+                <div class="post-image">
+                   
+                </div>
+            </article>
+
+            <article class="post post-style-2 event-post">
+                <div class="post-header">
+                    <img src="./img/rashid.jpeg" alt="Ayesha">
+                    <div>
+                        <h3>rashid Khan</h3>
+                        <span>🎉 Wedding Season • 1d</span>
+                    </div>
+                </div>
+                
+            </article>
+
+            
+
+           
+            <article class="post post-style-3">
+                <div class="post-header">
+                    <img src="./img/sajjad.jpeg" alt="Bilal">
+                    <div>
+                        <h3>sajjad khan</h3>
+                        <span>🌙 wazeerisatn • Just now</span>
+                    </div>
+                </div>
+                
+                </div>
+            </article>
+        </div>
+    </div>
+
+   
+</body>
+</html>
